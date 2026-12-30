@@ -34,5 +34,5 @@ for target in $TARGETS; do
 done
 
 for result in "${results[@]}"; do
-    echo "===> $result"
+    echo "===> $result\n"
 done
